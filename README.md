@@ -15,8 +15,14 @@ Uppgiften är att läsa ett kodexempel och förutse vad som kommer att skrivas u
 vid exekvering. 
 
 ### 2️⃣ Öva på funktioner och moduler
-Uppgiften är att läsa ett kodexempel och förutse vad som kommer att skrivas ut i konsollen 
-vid exekvering. 
+Uppgiften innebär att deklarera funktioner i en modul för att lösa ett antal koduppgifter.
+Modulen ska importeras i main.py och funktionerna ska anropas därifrån.
+
+### 3️⃣ Spelet 21
+Ett spel som frågar att dra kort från en kortlek. Kortens värde summeras och målet är att 
+komma så nära 21 som möjligt. Då spelaren är färdig simuleras ett spel av datorn med samma 
+kortlek.
+
 
 ## 📊 Status
 
@@ -26,7 +32,7 @@ Här nedan presenteras en översikt över statusen på lösande av uppgfterna.
 |:---------------------------------|:------:|
 | 1. Läsa och förstå kod           |   🟢   |
 | 2. Öva på funktioner och moduler |   🟢   |
-| 3. Spelet 21                     |   🔴   |
+| 3. Spelet 21                     |   🟢   |
 | 4. Pokerhand                     |   🔴   |
 | 5. Turtle graphics               |   🔴   |
 
