@@ -31,6 +31,10 @@ kortlek som tidigare. Slutligen presenterar programmet den slutliga handen och f
 spelaren vill spela igen. Programmet startas från "pokerhand.py" som importerar modulerna 
 "deck_functions.py" och "poker_funktions.py".
 
+### 4️⃣ Turtle graphics
+En möjlighet att lära lite om Pythons inbyggda paket för enkel grafik. Efter några 
+enklare övningar kodades ett program som skrev ut ordet PYTHON med turtle graphics.
+
 
 ## 📊 Status
 
@@ -42,7 +46,7 @@ Här nedan presenteras en översikt över statusen på lösande av uppgfterna.
 | 2. Öva på funktioner och moduler |   🟢   |
 | 3. Spelet 21                     |   🟢   |
 | 4. Pokerhand                     |   🟢   |
-| 5. Turtle graphics               |   🔴   |
+| 5. Turtle graphics               |   🟢   |
 
 
 > ⚠️ Projektet är under arbete
